@@ -9,7 +9,7 @@ To prepare a release follow these steps:
 * Tag the release commit:
   * `git tag vx.y.z` (replace x.y.z with the release version)
 * Push your commit:
-  * `git push origin master --tags`
+  * `git push origin master --tags` (**This command will trigger the publication of the release on Travis!**)
 * Update the extension version (package.json) to the next snapshot version:
   * You can call `gradlew updateVersion -PnewVersion=x.y.z-SNAPSHOT`
 * Commit the change:
