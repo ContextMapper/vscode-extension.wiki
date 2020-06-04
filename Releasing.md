@@ -13,6 +13,7 @@ To prepare a release follow these steps:
   * `git push origin master --tags` (**This command will trigger the publication of the release on Travis!**)
 * Update the extension version (package.json) to the next snapshot version:
   * You can call `gradlew updateVersion -PnewVersion=x.y.z-SNAPSHOT`
+* Run npmInstall via the following command `g clean snapshot npmInstall` (changes package-lock.json)
 * Commit the change:
   * `git commit -a -m "Prepare version for next development iteration"`
 * Push your commits:
